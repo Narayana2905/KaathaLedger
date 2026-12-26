@@ -1,0 +1,15 @@
+services:
+  auth-service:
+    environment:
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:?set it in .env}
+      APP_USERNAME: ${APP_USERNAME:-}
+      APP_PASSWORD: ${APP_PASSWORD:-}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:?set it in .env}
+      JWT_SECRET: ${JWT_SECRET:?set it in .env}
+  api-gateway:
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?set it in .env}
+  frontend:
+    build:
+      args:
+        VITE_GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
