@@ -14,9 +14,9 @@ export const Route = createFileRoute("/")({
     },
     head: () => ({
         meta: [
-            { title: "Sign in — Khata Ledger" },
+            { title: "Sign in — Srinivasa Finances" },
             { name: "description", content: "Private ledger for loans given and taken, monthly interest and repayments. Sign in to continue." },
-            { property: "og:title", content: "Khata Ledger" },
+            { property: "og:title", content: "Srinivasa Finances" },
             { property: "og:description", content: "Private ledger for loans given and taken, monthly interest and repayments." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },
@@ -54,7 +54,7 @@ function SignInPage() {
       <section className="flex flex-col justify-between bg-sidebar px-8 py-10 text-sidebar-foreground lg:px-14 lg:py-14">
         <div className="flex items-center gap-3">
           <img src="/favicon.svg" alt="" className="size-9"/>
-          <span className="font-display text-xl">Khata Ledger</span>
+          <span className="font-display text-xl">Srinivasa Finances</span>
         </div>
         <div className="my-12 max-w-xl">
           <h1 className="text-4xl leading-tight font-medium text-sidebar-accent-foreground sm:text-5xl">

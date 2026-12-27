@@ -21,9 +21,9 @@ export const Route = createFileRoute("/_authenticated/reports")({
     }),
     head: () => ({
         meta: [
-            { title: "Reports — Khata Ledger" },
+            { title: "Reports — Srinivasa Finances" },
             { name: "description", content: "Interest, principal, cash flow and ledger reports, with PDF and Excel export." },
-            { property: "og:title", content: "Reports — Khata Ledger" },
+            { property: "og:title", content: "Reports — Srinivasa Finances" },
             { property: "og:description", content: "Interest, principal, cash flow and ledger reports, with PDF and Excel export." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

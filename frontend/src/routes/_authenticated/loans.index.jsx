@@ -15,9 +15,9 @@ export const Route = createFileRoute("/_authenticated/loans/")({
     validateSearch: z.object({ type: z.string().optional(), status: z.string().optional(), person: z.string().optional(), q: z.string().optional() }),
     head: () => ({
         meta: [
-            { title: "Loans — Khata Ledger" },
+            { title: "Loans — Srinivasa Finances" },
             { name: "description", content: "Every loan you have given or taken, with outstanding principal and pending interest." },
-            { property: "og:title", content: "Loans — Khata Ledger" },
+            { property: "og:title", content: "Loans — Srinivasa Finances" },
             { property: "og:description", content: "Every loan you have given or taken, with outstanding principal and pending interest." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

@@ -15,9 +15,9 @@ import { formatDate, formatINR, personCode, sumMoney } from "@/lib/format";
 export const Route = createFileRoute("/_authenticated/people/$personId")({
     head: () => ({
         meta: [
-            { title: "Person profile — Khata Ledger" },
+            { title: "Person profile — Srinivasa Finances" },
             { name: "description", content: "A person's loans, balances and full transaction history." },
-            { property: "og:title", content: "Person profile — Khata Ledger" },
+            { property: "og:title", content: "Person profile — Srinivasa Finances" },
             { property: "og:description", content: "A person's loans, balances and full transaction history." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

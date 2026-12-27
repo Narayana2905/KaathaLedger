@@ -14,9 +14,9 @@ export const Route = createFileRoute("/_authenticated/people/")({
     validateSearch: z.object({ q: z.string().optional(), status: z.string().optional() }),
     head: () => ({
         meta: [
-            { title: "People — Khata Ledger" },
+            { title: "People — Srinivasa Finances" },
             { name: "description", content: "Everyone you lend to or borrow from, with their balances." },
-            { property: "og:title", content: "People — Khata Ledger" },
+            { property: "og:title", content: "People — Srinivasa Finances" },
             { property: "og:description", content: "Everyone you lend to or borrow from, with their balances." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

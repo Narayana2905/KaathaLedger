@@ -18,9 +18,9 @@ export const Route = createFileRoute("/_authenticated/interest")({
     }),
     head: () => ({
         meta: [
-            { title: "Interest — Khata Ledger" },
+            { title: "Interest — Srinivasa Finances" },
             { name: "description", content: "Monthly interest cycles: what is calculated, what is settled and what is still pending." },
-            { property: "og:title", content: "Interest — Khata Ledger" },
+            { property: "og:title", content: "Interest — Srinivasa Finances" },
             { property: "og:description", content: "Monthly interest cycles: what is calculated, what is settled and what is still pending." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

@@ -17,9 +17,9 @@ import { formatDate, formatINR, loanCode, modeLabel } from "@/lib/format";
 export const Route = createFileRoute("/_authenticated/loans/$loanId")({
     head: () => ({
         meta: [
-            { title: "Loan details — Khata Ledger" },
+            { title: "Loan details — Srinivasa Finances" },
             { name: "description", content: "Interest cycles, principal payments and the ledger for one loan." },
-            { property: "og:title", content: "Loan details — Khata Ledger" },
+            { property: "og:title", content: "Loan details — Srinivasa Finances" },
             { property: "og:description", content: "Interest cycles, principal payments and the ledger for one loan." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

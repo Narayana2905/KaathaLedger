@@ -20,9 +20,9 @@ const DESCRIPTION = "Bring loans from your notebook or Excel sheet into the ledg
 export const Route = createFileRoute("/_authenticated/import")({
     head: () => ({
         meta: [
-            { title: "Load old records — Khata Ledger" },
+            { title: "Load old records — Srinivasa Finances" },
             { name: "description", content: DESCRIPTION },
-            { property: "og:title", content: "Load old records — Khata Ledger" },
+            { property: "og:title", content: "Load old records — Srinivasa Finances" },
             { property: "og:description", content: DESCRIPTION },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },
@@ -81,7 +81,7 @@ function PreviewTable({ rows, outcomes, people, loans, workingRow }) {
     </Table>);
 }
 function downloadTemplate() {
-    buildImportTemplate().then((blob) => downloadBlob(blob, "khata-ledger-old-loans.xlsx")).catch((e) => toast.error(errorMessage(e)));
+    buildImportTemplate().then((blob) => downloadBlob(blob, "srinivasa-finances-old-loans.xlsx")).catch((e) => toast.error(errorMessage(e)));
 }
 function ImportPage() {
     const queryClient = useQueryClient();

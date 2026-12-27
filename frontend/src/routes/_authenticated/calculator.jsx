@@ -12,9 +12,9 @@ import { formatDate } from "@/lib/format";
 export const Route = createFileRoute("/_authenticated/calculator")({
     head: () => ({
         meta: [
-            { title: "Interest calculator — Khata Ledger" },
+            { title: "Interest calculator — Srinivasa Finances" },
             { name: "description", content: "Try the monthly interest rules on any loan and see the month-by-month result." },
-            { property: "og:title", content: "Interest calculator — Khata Ledger" },
+            { property: "og:title", content: "Interest calculator — Srinivasa Finances" },
             { property: "og:description", content: "Try the monthly interest rules on any loan and see the month-by-month result." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

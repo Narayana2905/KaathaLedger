@@ -13,9 +13,9 @@ import { formatDate, formatINR, formatMonth, sumMoney } from "@/lib/format";
 export const Route = createFileRoute("/_authenticated/dashboard")({
     head: () => ({
         meta: [
-            { title: "Dashboard — Khata Ledger" },
+            { title: "Dashboard — Srinivasa Finances" },
             { name: "description", content: "Your lending and borrowing position at a glance." },
-            { property: "og:title", content: "Dashboard — Khata Ledger" },
+            { property: "og:title", content: "Dashboard — Srinivasa Finances" },
             { property: "og:description", content: "Your lending and borrowing position at a glance." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

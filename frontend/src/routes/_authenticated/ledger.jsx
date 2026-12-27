@@ -18,9 +18,9 @@ export const Route = createFileRoute("/_authenticated/ledger")({
     }),
     head: () => ({
         meta: [
-            { title: "Ledger — Khata Ledger" },
+            { title: "Ledger — Srinivasa Finances" },
             { name: "description", content: "The permanent record of every loan, repayment and interest entry." },
-            { property: "og:title", content: "Ledger — Khata Ledger" },
+            { property: "og:title", content: "Ledger — Srinivasa Finances" },
             { property: "og:description", content: "The permanent record of every loan, repayment and interest entry." },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary" },

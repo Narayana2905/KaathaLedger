@@ -36,7 +36,7 @@ function NavLinks({ onNavigate }) {
 function Brand() {
     return (<Link to="/dashboard" className="flex items-center gap-3 px-3 text-sidebar-accent-foreground">
       <img src="/favicon.svg" alt="" className="size-8"/>
-      <span className="font-display text-lg">Khata Ledger</span>
+      <span className="font-display text-lg">Srinivasa Finances</span>
     </Link>);
 }
 function AccountBox() {
