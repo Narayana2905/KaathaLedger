@@ -1,0 +1,10 @@
+x-java: &java
+  restart: unless-stopped
+  environment: { JAVA_TOOL_OPTIONS: "-Xmx256m" }
+services:
+  mysql: { restart: unless-stopped, command: ["--performance-schema=OFF"] }
+  auth-service: *java
+  people-service: *java
+  loan-service: *java
+  api-gateway: *java
+  frontend: { restart: unless-stopped }
