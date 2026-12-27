@@ -10,3 +10,7 @@ Ported: UI source (TS to JS), routing, styles, `GET /api/v1/people`.
 Not ported: sign-in, people writes, loans, interest, ledger, reports, import, audit.
 Original business rules to port: drizzle/migrations/*.sql, lib/interest.server.ts.
 No authentication yet: do not expose to a network.
+
+
+docker compose up -d
+docker compose ps -a
